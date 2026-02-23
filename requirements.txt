@@ -1,0 +1,18 @@
+# Data handling
+pandas>=2.0.0
+pypdf>=3.0.0
+python-pptx>=0.6.0
+
+# Vector store & embeddings (semantic search)
+chromadb>=0.4.22
+sentence-transformers>=2.2.0
+
+# Graph (relationships)
+networkx>=3.0
+
+# Utilities (numpy before sentence-transformers; <2 for PyTorch compatibility)
+numpy>=1.24.0,<2.0.0
+python-dotenv>=1.0.0
+
+# Chat interface (optional: streamlit for demo)
+streamlit>=1.28.0
